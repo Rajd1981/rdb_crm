@@ -13,7 +13,7 @@ import Sidebar from "../components/dashboard/Sidebar";
 import OtpLockScreen from "../components/dashboard/OtpLockScreen";
 
 // Import the dedicated dashboard view component
-import DashboardView from "../components/dashboard/dashboardview";
+import DashboardView from "../components/dashboard/DashboardView";
 
 const IDLE_TIMEOUT_MS = 30 * 60 * 1000; // 30 minutes
 
