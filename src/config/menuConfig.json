@@ -1,0 +1,262 @@
+[
+  { "type": "section", "label": "Settings" },
+  {
+    "type": "group",
+    "key": "website_setting",
+    "label": "Website Setting",
+    "children": [{ "type": "leaf", "key": "header_setting", "label": "Header Setting" }]
+  },
+  {
+    "type": "group",
+    "key": "api_integration",
+    "label": "Api Integration",
+    "children": [
+      { "type": "leaf", "key": "email_config", "label": "Email Config" },
+      { "type": "leaf", "key": "message_config", "label": "Message Config" },
+      {
+        "type": "group",
+        "key": "message_template",
+        "label": "Message Template",
+        "children": [
+          { "type": "leaf", "key": "text_message", "label": "Text Message" },
+          { "type": "leaf", "key": "whatsapp_message", "label": "Whatsapp Message" }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "group",
+    "key": "school_setting",
+    "label": "School Setting",
+    "children": [
+      { "type": "leaf", "key": "school_info", "label": "School Info" },
+      { "type": "leaf", "key": "multi_header", "label": "Multi Header" },
+      { "type": "leaf", "key": "class_info", "label": "Class Info" },
+      { "type": "leaf", "key": "section_info", "label": "Section Info" },
+      { "type": "leaf", "key": "house_info", "label": "House Info" },
+      { "type": "leaf", "key": "locality_info", "label": "Locality Info" },
+      { "type": "leaf", "key": "shift_info", "label": "Shift Info" },
+      { "type": "leaf", "key": "stream_info", "label": "Stream Info" },
+      { "type": "leaf", "key": "category_info", "label": "Category Info" },
+      { "type": "leaf", "key": "cast_info", "label": "Cast Info" },
+      { "type": "leaf", "key": "hostel_info", "label": "Hostel Info" },
+      { "type": "leaf", "key": "email_setting", "label": "Email Setting" },
+      { "type": "leaf", "key": "attendence_setting", "label": "Attendence Setting" },
+      {
+        "type": "group",
+        "key": "class_fee_setting",
+        "label": "Class Fee Setting",
+        "children": [
+          { "type": "leaf", "key": "fee_category", "label": "Fee Category" },
+          { "type": "leaf", "key": "fee_head", "label": "Fee Head" },
+          { "type": "leaf", "key": "configure_fee_plan", "label": "Configure Fee Plan" }
+        ]
+      },
+      {
+        "type": "group",
+        "key": "user_credential",
+        "label": "User Credential",
+        "children": [
+          { "type": "leaf", "key": "user_types", "label": "User Types" },
+          { "type": "leaf", "key": "manage_users", "label": "Manage Users" }
+        ]
+      },
+      { "type": "leaf", "key": "support_videos", "label": "Support Videos" }
+    ]
+  },
+  { "type": "leaf-top", "key": "qr_attendance", "label": "QR Attendance" },
+  { "type": "section", "label": "Accounting" },
+  {
+    "type": "group",
+    "key": "student",
+    "label": "Student",
+    "children": [
+      { "type": "leaf", "key": "student_enquiry", "label": "Student Enquiry" },
+      { "type": "leaf", "key": "student_admission", "label": "Student Admission" },
+      { "type": "leaf", "key": "roll_no_setting", "label": "Roll No Setting" },
+      { "type": "leaf", "key": "update_sr_no", "label": "Update Sr. No" },
+      { "type": "leaf", "key": "student_id_card", "label": "Student ID Card" },
+      { "type": "leaf", "key": "document_wallet", "label": "Document Wallet" },
+      {
+        "type": "group",
+        "key": "student_import_export",
+        "label": "Import / Export",
+        "children": [
+          { "type": "leaf", "key": "import_student", "label": "Import Student" },
+          { "type": "leaf", "key": "export_student", "label": "Export Student" }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "group",
+    "key": "fee_info",
+    "label": "Fee Info",
+    "children": [
+      { "type": "leaf", "key": "fee_entry", "label": "Fee Entry" },
+      { "type": "leaf", "key": "fee_modify", "label": "Fee Modify" },
+      { "type": "leaf", "key": "due_payment", "label": "Due Payment" },
+      { "type": "leaf", "key": "due_list", "label": "Due List" },
+      { "type": "leaf", "key": "paid_due_list", "label": "Paid Due List" },
+      { "type": "leaf", "key": "fee_settings", "label": "Fee Settings" }
+    ]
+  },
+  {
+    "type": "group",
+    "key": "transport_info",
+    "label": "Transport Info",
+    "children": [
+      { "type": "leaf", "key": "area_entry", "label": "Area Entry" },
+      { "type": "leaf", "key": "vehicale_entry", "label": "Vehicale Entry" },
+      { "type": "leaf", "key": "allow_vehicale", "label": "Allow Vehicale" },
+      { "type": "leaf", "key": "transport_send_message", "label": "Send Message" },
+      { "type": "leaf", "key": "vehicle_stu_list", "label": "Vehicle Stu. List" }
+    ]
+  },
+  {
+    "type": "group",
+    "key": "employee_info",
+    "label": "Employee Info",
+    "children": [
+      { "type": "leaf", "key": "department_info", "label": "Department Info" },
+      { "type": "leaf", "key": "employee_info_leaf", "label": "Employee Info" },
+      { "type": "leaf", "key": "advance_payment", "label": "Advance Payment" },
+      { "type": "leaf", "key": "salary_payment", "label": "Salary Payment" },
+      { "type": "leaf", "key": "employee_id_card", "label": "Id Card" },
+      { "type": "leaf", "key": "employee_attendance", "label": "Attendance" },
+      { "type": "leaf", "key": "attendance_sms", "label": "Attendance SMS" }
+    ]
+  },
+  {
+    "type": "group",
+    "key": "attendance",
+    "label": "Attendance",
+    "children": [
+      { "type": "leaf", "key": "attendance_entry", "label": "Attendance Entry" },
+      { "type": "leaf", "key": "attendance_send_message", "label": "Send Message" }
+    ]
+  },
+  {
+    "type": "group",
+    "key": "expense",
+    "label": "Expense",
+    "children": [
+      { "type": "leaf", "key": "expense_type", "label": "Expense Type" },
+      { "type": "leaf", "key": "expense_entry", "label": "Expense Entry" }
+    ]
+  },
+  {
+    "type": "group",
+    "key": "certificate",
+    "label": "Certificate",
+    "children": [
+      { "type": "leaf", "key": "certificate_setting", "label": "Certificate Setting" },
+      { "type": "leaf", "key": "transfer_certificate", "label": "Transfer Certificate" },
+      { "type": "leaf", "key": "dob_certificate", "label": "DOB Certificate" },
+      { "type": "leaf", "key": "character_certificate", "label": "Character Certificate" },
+      { "type": "leaf", "key": "fee_certificate", "label": "Fee Certificate" },
+      { "type": "leaf", "key": "experience_letter", "label": "Experience Letter" }
+    ]
+  },
+  {
+    "type": "group",
+    "key": "examination",
+    "label": "Examination",
+    "children": [
+      { "type": "leaf", "key": "report_card_setting", "label": "Report Card Setting" },
+      { "type": "leaf", "key": "subject_entry", "label": "Subject Entry" },
+      { "type": "leaf", "key": "exam_entry", "label": "Exam Entry" },
+      { "type": "leaf", "key": "admit_card", "label": "Admit Card" },
+      { "type": "leaf", "key": "mark_entry", "label": "Mark Entry" },
+      { "type": "leaf", "key": "exam_attendance_entry", "label": "Attendance Entry" },
+      { "type": "leaf", "key": "rank_setting", "label": "Rank Setting" },
+      { "type": "leaf", "key": "print_exam_result", "label": "Print Exam Result" },
+      { "type": "leaf", "key": "print_merit_list", "label": "Print Merit List" }
+    ]
+  },
+  {
+    "type": "group",
+    "key": "inventory",
+    "label": "Inventory",
+    "children": [
+      { "type": "leaf", "key": "inventory_settings", "label": "Settings" },
+      {
+        "type": "group",
+        "key": "inventory_vendor",
+        "label": "Vendor",
+        "children": [
+          { "type": "leaf", "key": "vendor_info", "label": "Vendor Info" },
+          { "type": "leaf", "key": "purchase_entry", "label": "Purchase Entry" },
+          { "type": "leaf", "key": "vendor_payment", "label": "Vendor Payment" }
+        ]
+      },
+      { "type": "leaf", "key": "inventory_sale", "label": "Sale" },
+      { "type": "leaf", "key": "payment_receipt", "label": "Payment Receipt" },
+      {
+        "type": "group",
+        "key": "inventory_stocks",
+        "label": "Stocks",
+        "children": [
+          { "type": "leaf", "key": "current_stocks", "label": "Current Stocks" },
+          { "type": "leaf", "key": "out_of_stocks", "label": "Out Of Stocks" },
+          { "type": "leaf", "key": "reorder_stocks", "label": "Reorder Stocks" }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "group",
+    "key": "message",
+    "label": "Message",
+    "children": [
+      { "type": "leaf", "key": "message_templates", "label": "Message Templates" },
+      { "type": "leaf", "key": "whatsapp_templates", "label": "Whatsapp Templates" },
+      { "type": "leaf", "key": "student_message", "label": "Student Message" },
+      { "type": "leaf", "key": "employee_message", "label": "Employee Message" },
+      { "type": "leaf", "key": "attendance_message", "label": "Attendance Message" },
+      { "type": "leaf", "key": "notice_message", "label": "Notice Message" }
+    ]
+  },
+  { "type": "section", "label": "Report" },
+  {
+    "type": "group",
+    "key": "reports",
+    "label": "Report",
+    "children": [
+      {
+        "type": "group",
+        "key": "ledger_report",
+        "label": "Ledger Report",
+        "children": [
+          { "type": "leaf", "key": "daybook_report", "label": "Daybook Report" },
+          { "type": "leaf", "key": "cash_ledger", "label": "Cash Ledger" },
+          { "type": "leaf", "key": "bank_ledger", "label": "Bank Ledger" }
+        ]
+      },
+      { "type": "leaf", "key": "expense_report", "label": "Expense Report" },
+      { "type": "leaf", "key": "student_report", "label": "Student Report" },
+      { "type": "leaf", "key": "employee_report", "label": "Employee Report" },
+      { "type": "leaf", "key": "inventory_ledger_report", "label": "Inventory Ledger" },
+      { "type": "leaf", "key": "user_logs_report", "label": "User Logs Report" }
+    ]
+  },
+  {
+    "type": "group",
+    "key": "recycle_bin",
+    "label": "Recycle Bin",
+    "isFooter": true,
+    "children": [
+      {
+        "type": "group",
+        "key": "recycle_student",
+        "label": "Student",
+        "children": [
+          { "type": "leaf", "key": "recycle_student_enquiry", "label": "Student Enquiry" },
+          { "type": "leaf", "key": "recycle_student_admission", "label": "Student Admission" }
+        ]
+      },
+      { "type": "leaf", "key": "recycle_inventory", "label": "Inventory" },
+      { "type": "leaf", "key": "recycle_student_fee", "label": "Student Fee" }
+    ]
+  }
+]
